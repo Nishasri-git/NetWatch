@@ -1,0 +1,99 @@
+/* NetWatch Design Tokens */
+:root {
+  /* Palette: Deep Navy SOC Surfaces */
+  --bg-canvas: #060b14;
+  --bg-shell: #09111f;
+  --bg-surface: #0d1728;
+  --bg-surface-alt: #101c31;
+  --bg-elevated: #14223a;
+  --bg-hover: #182946;
+  --bg-input: #0a1322;
+  --bg-backdrop: rgba(3, 7, 15, 0.72);
+
+  /* Borders */
+  --border-subtle: #1b2b45;
+  --border-default: #243757;
+  --border-strong: #324b73;
+
+  /* Typography */
+  --text-primary: #edf2f9;
+  --text-secondary: #a8b9cf;
+  --text-muted: #8096b5;
+  --text-inverse: #061019;
+
+  /* Brand & Data Accents (restrained teal + blue) */
+  --accent-teal: #2dd4bf;
+  --accent-teal-strong: #14b8a6;
+  --accent-teal-soft: rgba(45, 212, 191, 0.12);
+  --accent-teal-border: rgba(45, 212, 191, 0.34);
+
+  --accent-blue: #38bdf8;
+  --accent-blue-strong: #0ea5e9;
+  --accent-blue-soft: rgba(56, 189, 248, 0.12);
+  --accent-blue-border: rgba(56, 189, 248, 0.32);
+
+  /* Threat Severity ONLY (red / amber / neutral-blue) */
+  --sev-critical: #f87171;
+  --sev-critical-solid: #ef4444;
+  --sev-critical-soft: rgba(239, 68, 68, 0.14);
+  --sev-critical-border: rgba(239, 68, 68, 0.38);
+
+  --sev-high: #fb923c;
+  --sev-high-solid: #f97316;
+  --sev-high-soft: rgba(249, 115, 22, 0.14);
+  --sev-high-border: rgba(249, 115, 22, 0.38);
+
+  --sev-medium: #fbbf24;
+  --sev-medium-solid: #f59e0b;
+  --sev-medium-soft: rgba(245, 158, 11, 0.14);
+  --sev-medium-border: rgba(245, 158, 11, 0.36);
+
+  --sev-low: #38bdf8;
+  --sev-low-solid: #0284c7;
+  --sev-low-soft: rgba(56, 189, 248, 0.12);
+  --sev-low-border: rgba(56, 189, 248, 0.3);
+
+  /* Fonts */
+  --font-sans: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Inter", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "Cascadia Code", "JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+
+  /* Spacing Scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Radii */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  /* Layout Dimensions */
+  --sidebar-width: 240px;
+  --topbar-height: 60px;
+
+  /* Elevation */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.58);
+
+  /* Z-index layers */
+  --z-sidebar: 40;
+  --z-topbar: 30;
+  --z-popover: 60;
+  --z-tooltip: 80;
+  --z-drawer-backdrop: 90;
+  --z-drawer: 100;
+  --z-modal: 120;
+  --z-toast: 140;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --transition-fast: 140ms var(--ease-out);
+  --transition-normal: 220ms var(--ease-out);
+}
